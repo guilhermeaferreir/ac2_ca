@@ -1,0 +1,5 @@
+com\example\subscription\domain\EnrollmentException.class
+com\example\subscription\domain\Student.class
+com\example\subscription\service\GamificationService.class
+com\example\subscription\SubscriptionApplication.class
+com\example\subscription\domain\BusinessRules.class

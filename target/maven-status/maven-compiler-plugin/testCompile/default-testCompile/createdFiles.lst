@@ -1,0 +1,6 @@
+com\example\subscription\bdd\CucumberSpringConfig.class
+com\example\subscription\bdd\World.class
+com\example\subscription\EnrollmentExceptionTest.class
+com\example\subscription\GamificationServiceTest.class
+com\example\subscription\bdd\CucumberSuite.class
+com\example\subscription\bdd\steps\GamificationSteps.class
