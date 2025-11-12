@@ -1,8 +1,9 @@
 package com.example.subscription.bdd;
 
-import com.example.subscription.domain.Student;
 import io.cucumber.spring.ScenarioScope;
 import org.springframework.stereotype.Component;
+
+import com.example.subscription.domain.entity.Student;
 
 @Component
 @ScenarioScope
