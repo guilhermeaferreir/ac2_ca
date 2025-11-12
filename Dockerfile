@@ -1,4 +1,4 @@
-FROM eclipse-temurin:jdk-17
+FROM eclipse-temurin:21.0.2_13-jdk
 
 # Set the working directory in the container
 WORKDIR /subscription-service
